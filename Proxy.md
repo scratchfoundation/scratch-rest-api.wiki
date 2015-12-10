@@ -17,84 +17,217 @@ curl -X GET "https://api.scratch.mit.edu/proxy/featured"
 #### Example Response
 ```json
 {
-"community_newest_projects":[{"thumbnail_url":"//cdn.scratch.mit.edu/static/site/projects/thumbnails/9051/4873.png","title":"Christmas CC - ENTRY","creator":"Auburntea5","type":"project","id":90514873,"love_count":0}],
-"community_most_remixed_projects":[{"title":"PlatformerAdventure","type":"project","remixers_count":176,"love_count":2591,"thumbnail_url":"//cdn.scratch.mit.edu/static/site/projects/thumbnails/8202/5746.png","creator":"2sad4me","id":82025746}],
-"community_featured_studios":[{"thumbnail_url":"//cdn.scratch.mit.edu/static/site/galleries/thumbnails/167/2166.png","type":"gallery","id":1672166,"title":"We Bare Bears Studio"}],
-"community_most_loved_projects":[{"thumbnail_url":"//cdn.scratch.mit.edu/static/site/projects/thumbnails/8927/3576.png","title":"Kano","creator":"RRReol","type":"project","id":89273576,"love_count":191}],
-"community_featured_projects":[{"thumbnail_url":"//cdn.scratch.mit.edu/static/site/projects/thumbnails/7879/8044.png","title":"ice basketball","creator":"pgpg","type":"project","id":78798044,"love_count":332}],
-
+    "community_featured_projects": [
+        {
+            "creator": "pgpg",
+            "id": 78798044,
+            "love_count": 332,
+            "thumbnail_url": "//cdn.scratch.mit.edu/static/site/projects/thumbnails/7879/8044.png",
+            "title": "ice basketball",
+            "type": "project"
+        }
+    ],
+    "community_featured_studios": [
+        {
+            "id": 1672166,
+            "thumbnail_url": "//cdn.scratch.mit.edu/static/site/galleries/thumbnails/167/2166.png",
+            "title": "We Bare Bears Studio",
+            "type": "gallery"
+        }
+    ],
+    "community_most_loved_projects": [
+        {
+            "creator": "RRReol",
+            "id": 89273576,
+            "love_count": 191,
+            "thumbnail_url": "//cdn.scratch.mit.edu/static/site/projects/thumbnails/8927/3576.png",
+            "title": "Kano",
+            "type": "project"
+        }
+    ],
+    "community_most_remixed_projects": [
+        {
+            "creator": "2sad4me",
+            "id": 82025746,
+            "love_count": 2591,
+            "remixers_count": 176,
+            "thumbnail_url": "//cdn.scratch.mit.edu/static/site/projects/thumbnails/8202/5746.png",
+            "title": "PlatformerAdventure",
+            "type": "project"
+        }
+    ],
+    "community_newest_projects": [
+        {
+            "creator": "Auburntea5",
+            "id": 90514873,
+            "love_count": 0,
+            "thumbnail_url": "//cdn.scratch.mit.edu/static/site/projects/thumbnails/9051/4873.png",
+            "title": "Christmas CC - ENTRY",
+            "type": "project"
+        }
+    ]
 }
 ```
 
 --------------------------------
-## GET `/proxy/featured/:id/featured`
-Returns projects for the following custom homepage rows. If a custom homepage row is empty then the row is not returned:
+## GET `/proxy/users/:id/featured`
+Returns projects for the following user-specific homepage rows, if they exist for the user:
 
 * Projects by Scratchers I am following
 * Projects loved by Scratchers I am following
 * Projects in studios I am following
 
 #### Request Parameters
-* **:id** – the key in the auth_table [Please correct if I am wrong] . rattar2 key would be 9404324
+* **:id** – the user's unique id.
   
 #### Request URL
-`https://api.scratch.mit.edu/proxy/users/9404324/featured`
+`https://api.scratch.mit.edu/proxy/users/:id/featured`
 #### Example Request
 ```bash
-curl -X GET "https://api.scratch.mit.edu/proxy/users/9404324/featured"
+curl -X GET "https://api.scratch.mit.edu/proxy/users/167/featured"
 ```
 
 #### Example Response
 ```json
 {
-"custom_projects_by_following":[{"title":"Test","type":"project","remixers_count":"0","love_count":"0","thumbnail_url":"//cdn.scratch.mit.edu/static/site/projects/thumbnails/9006/0756.png","creator":"rattar2ping","id":"90060756"}],
-"custom_projects_in_studios_following":[{"title":"Graphical Coolness Lady&bug-91","type":"project","remixers_count":"0","love_count":"0","thumbnail_url":"//cdn.scratch.mit.edu/static/site/projects/thumbnails/8974/5095.png","creator":"rattar2","id":"89745095"},{"title":"Cloud 94 remix-91","type":"project","remixers_count":"0","love_count":"0","thumbnail_url":"//cdn.scratch.mit.edu/static/site/projects/thumbnails/8974/3033.png","creator":"rattar2","id":"89743033"},{"title":"Graphical Coolness Ladybug-102","type":"project","remixers_count":"0","love_count":"0","thumbnail_url":"//cdn.scratch.mit.edu/static/site/projects/thumbnails/8974/4877.png","creator":"rattar2","id":"89744877"},{"title":"Graphical Coolness Ladybug3-86","type":"project","remixers_count":"0","love_count":"0","thumbnail_url":"//cdn.scratch.mit.edu/static/site/projects/thumbnails/8974/5310.png","creator":"rattar2","id":"89745310"}]
+    "community_featured_projects": [
+        {
+            "creator": "pgpg",
+            "id": 78798044,
+            "love_count": 332,
+            "thumbnail_url": "//cdn.scratch.mit.edu/static/site/projects/thumbnails/7879/8044.png",
+            "title": "ice basketball",
+            "type": "project"
+        }
+    ],
+    "community_featured_studios": [
+        {
+            "id": 1672166,
+            "thumbnail_url": "//cdn.scratch.mit.edu/static/site/galleries/thumbnails/167/2166.png",
+            "title": "We Bare Bears Studio",
+            "type": "gallery"
+        }
+    ],
+    "community_most_loved_projects": [
+        {
+            "creator": "RRReol",
+            "id": 89273576,
+            "love_count": 191,
+            "thumbnail_url": "//cdn.scratch.mit.edu/static/site/projects/thumbnails/8927/3576.png",
+            "title": "Kano",
+            "type": "project"
+        }
+    ],
+    "community_most_remixed_projects": [
+        {
+            "creator": "2sad4me",
+            "id": 82025746,
+            "love_count": 2591,
+            "remixers_count": 176,
+            "thumbnail_url": "//cdn.scratch.mit.edu/static/site/projects/thumbnails/8202/5746.png",
+            "title": "PlatformerAdventure",
+            "type": "project"
+        }
+    ],
+    "community_newest_projects": [
+        {
+            "creator": "Auburntea5",
+            "id": 90514873,
+            "love_count": 0,
+            "thumbnail_url": "//cdn.scratch.mit.edu/static/site/projects/thumbnails/9051/4873.png",
+            "title": "Christmas CC - ENTRY",
+            "type": "project"
+        }
+    ]
 }
 ```
 --------------------------------
 ## GET `/proxy/users/:id/activity`
-Returns the current social activity for the the users that user<:id> is following. i.e What's Happening Box homepage
+Returns the recent social activity for whomever the user specified in `:id` is following (i.e the "What's Happening" box on the homepage)
 
 #### Request Parameters
 * **:id** – The username
 
 #### Request URL
-`https://api.scratch.mit.edu/proxy/users/rattar2/activity`
-`https://api.scratch.mit.edu/proxy/users/rattar2/activity?limit=5`
+`https://api.scratch.mit.edu/proxy/users/mres/activity`
+`https://api.scratch.mit.edu/proxy/users/mres/activity?limit=5`
+
 #### Example Request
 ```bash
-curl -X GET "https://api.scratch.mit.edu/proxy/users/rattar2/activity"
+curl -X GET "https://api.scratch.mit.edu/proxy/users/mres/activity?limit=3"
 ```
 
 #### Example Response
 ```json
 [
-{"obj_id":89754173,"datetime_created":"2015-12-07T20:29:59",
-"actor":
-{"username":"rattar2ping","pk":13860767,"thumbnail_url":"//cdn.scratch.mit.edu/static/site/users/avatars/default.png","admin":false},"pk":201240998,"message":"\nfavorited\n   <a href=\"/projects/89754173/\">LDYBU2_1448996730</a>","extra_data":{"project_title":"LDYBU2_1448996730"},"type":3},{"obj_id":89754173,"datetime_created":"2015-12-07T20:29:59","actor":
-{"username":"rattar2ping","pk":13860767,"thumbnail_url":"//cdn.scratch.mit.edu/static/site/users/avatars/default.png","admin":false},"pk":201240994,"message":"\nloved\n    <a href=\"/projects/89754173/\">LDYBU2_1448996730</a>","extra_data":{"project_title":"LDYBU2_1448996730"},"type":2},{"obj_id":90060756,"datetime_created":"2015-12-03T17:51:10","actor":
-{"username":"rattar2ping","pk":13860767,"thumbnail_url":"//cdn.scratch.mit.edu/static/site/users/avatars/default.png","admin":false},"pk":200187406,"message":"\nshared the project \n    <a href=\"/projects/90060756/\" data-tag=\"object\">Test</a>","extra_data":{"project_title":"Test"},"type":10}
+    {
+        "actor": {
+            "admin": false,
+            "pk": 2480703,
+            "thumbnail_url": "//cdn.scratch.mit.edu/static/site/users/avatars/248/0703.png",
+            "username": "CrazyNimbus"
+        },
+        "datetime_created": "2015-12-10T13:47:15",
+        "extra_data": {
+            "project_title": "Bearstack Coding BETA"
+        },
+        "message": "\nloved\n    <a href=\"/projects/90685890/\">Bearstack Coding BETA</a>",
+        "obj_id": 90685890,
+        "pk": 201983576,
+        "type": 2
+    },
+    {
+        "actor": {
+            "admin": false,
+            "pk": 676422,
+            "thumbnail_url": "//cdn.scratch.mit.edu/static/site/users/avatars/67/6422.png",
+            "username": "getbent"
+        },
+        "datetime_created": "2015-12-10T13:34:00",
+        "extra_data": {
+            "project_title": "3D Game Test"
+        },
+        "message": "\nloved\n    <a href=\"/projects/89530941/\">3D Game Test</a>",
+        "obj_id": 89530941,
+        "pk": 201981315,
+        "type": 2
+    },
+    {
+        "actor": {
+            "admin": false,
+            "pk": 676422,
+            "thumbnail_url": "//cdn.scratch.mit.edu/static/site/users/avatars/67/6422.png",
+            "username": "getbent"
+        },
+        "datetime_created": "2015-12-10T13:34:00",
+        "extra_data": {
+            "project_title": "3D Game Test"
+        },
+        "message": "\nfavorited\n   <a href=\"/projects/89530941/\">3D Game Test</a>",
+        "obj_id": 89530941,
+        "pk": 201981314,
+        "type": 3
+    }
 ]
-
 ```
 --------------------------------
 ## GET `/proxy/users/:id/activity/count`
-Returns the number of unread messages. [Please correct if I am wrong]
+Returns the number of unread messages for a given user.
 
 #### Request Parameters
 * **:id** – The username
 
 #### Request URL
-`https://api.scratch.mit.edu/proxy/users/rattar2/activity/count`
+`https://api.scratch.mit.edu/proxy/users/mres/activity/count`
 
 #### Example Request
 ```bash
-curl -X GET "https://api.scratch.mit.edu/proxy/users/rattar2/activity/count"
+curl -X GET "https://api.scratch.mit.edu/proxy/users/mres/activity/count"
 ```
 
 #### Example Response
 ```json
-{"msg_count":0}
-
-
+{
+    "msg_count": 0
+}
 ```
