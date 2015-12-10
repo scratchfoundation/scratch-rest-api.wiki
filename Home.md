@@ -9,9 +9,3 @@ will return a JSON object containing the list of people user `mres` is following
 
 ## Query Parameters
 The API provides two optional query parameters that can be used to limit and/or paginate routes that return an array. `limit` defaults to `20` items which is the maximum number of items that the API will return at any one time. `offset` defaults to `0` but can be any number up to `9007199254740991` (the maximum 64-bit floating point value).
-
-## Rate Limits
-coming soon!
-
-## Authentication
-coming soon!
