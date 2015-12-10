@@ -1,12 +1,12 @@
-### GET `/users/:id`
+### GET `/users/:username`
 
 Returns basic information about the specified user based on the provided username.
 
 #### Request URL
-`https://api.scratch.mit.edu/users/:id`
+`https://api.scratch.mit.edu/users/:username`
 
 #### Request Parameters
-* **:id** – the username of the user for whom to get information
+* **:username** – the username of the user for whom to get information
 
 #### Example Request
 ```bash
