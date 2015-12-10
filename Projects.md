@@ -12,5 +12,7 @@ curl -X GET "https://api.scratch.mit.edu/projects/count/all"
 
 #### Example Response
 ```json
-{"count":11893951}
+{
+    "count": 11893951
+}
 ```
