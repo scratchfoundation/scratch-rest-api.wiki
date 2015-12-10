@@ -16,7 +16,7 @@ curl -X GET "https://api.scratch.mit.edu/users/mres/messages/count"
 #### Example Response
 ```json
 {
-    count: 0
+    "count": 0
 }
 ```
 
