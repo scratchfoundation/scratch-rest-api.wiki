@@ -142,15 +142,15 @@ curl -X GET "https://api.scratch.mit.edu/proxy/users/167/featured"
 }
 ```
 --------------------------------
-## GET `/proxy/users/:id/activity`
-Returns the recent social activity for whomever the user specified in `:id` is following (i.e the "What's Happening" box on the homepage)
+## GET `/proxy/users/:username/activity`
+Returns the recent social activity for whomever the user specified in `:username` is following (i.e the "What's Happening" box on the homepage)
 
 #### Request Parameters
-* **:id** – The username
+* **:username** – The username of the user for whom to get activity
 
 #### Request URL
-`https://api.scratch.mit.edu/proxy/users/mres/activity`
-`https://api.scratch.mit.edu/proxy/users/mres/activity?limit=5`
+`https://api.scratch.mit.edu/proxy/users/:username/activity`
+`https://api.scratch.mit.edu/proxy/users/:username/activity?limit=5`
 
 #### Example Request
 ```bash
@@ -211,14 +211,14 @@ curl -X GET "https://api.scratch.mit.edu/proxy/users/mres/activity?limit=3"
 ]
 ```
 --------------------------------
-## GET `/proxy/users/:id/activity/count`
+## GET `/proxy/users/:username/activity/count`
 Returns the number of unread messages for a given user.
 
 #### Request Parameters
-* **:id** – The username
+* **:username** – The username of the user for whom to get the count
 
 #### Request URL
-`https://api.scratch.mit.edu/proxy/users/mres/activity/count`
+`https://api.scratch.mit.edu/proxy/users/:username/activity/count`
 
 #### Example Request
 ```bash
