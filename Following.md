@@ -1,12 +1,12 @@
-### GET `/users/:id/following`
+### GET `/users/:username/following`
 
 Returns an array of users that the specified user is following.
 
 #### Request URL
-`https://api.scratch.mit.edu/users/:id/following`
+`https://api.scratch.mit.edu/users/:username/following`
 
 #### Request Parameters
-* **:id** – the username of the user for whom to get the following list
+* **:username** – the username of the user for whom to get the following list
 
 #### Example Request
 ```bash
