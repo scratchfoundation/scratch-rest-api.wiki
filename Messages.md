@@ -1,5 +1,3 @@
-*(IN DEVELOPMENT)*
-
 ## GET `/users/:username/messages/count`
 
 Returns the number of unread messages for a user. To be released.
