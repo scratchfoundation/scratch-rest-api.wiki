@@ -1,6 +1,6 @@
 ### GET `/users/:username/following`
 
-Returns an array of users that the specified user is following.
+Returns a list of users that the specified user is following.
 
 #### Request URL
 `https://api.scratch.mit.edu/users/:username/following`
@@ -9,7 +9,7 @@ Returns an array of users that the specified user is following.
 * **:username** – the username of the user for whom to get the following list
 
 #### Optional URL Parameters
-* **limit** – integer value representing the number of projects to limit the response to.
+* **limit** – integer value representing the number of users to limit the response to.
 * **offset** – integer value representing where in the list of who the user is following to start retrieving from. Users are returned in order of when they were most recently followed, so if `offset=5`, then the response will start with the 5th most recent person the user started following.
 
 #### Example Request
@@ -48,4 +48,26 @@ curl -X GET "https://api.scratch.mit.edu/users/mres/following?limit=2"
         }
     }
 ]
+```
+***
+_(IN DEVELOPMENT)_
+
+### GET `/users/:username/followers`
+
+Returns a list of users that follow the specified user.
+
+#### Request URL
+`https://api.scratch.mit.edu/users/:username/followers`
+
+#### Request Parameters
+* **:username** – the username of the user for whom to get the followers list
+
+#### Optional URL Parameters
+* **limit** – integer value representing the number of users to limit the response to.
+* **offset** – integer value representing where in the list of followers to start retrieving from. Users are returned in order of when they most recently followed the user, so if `offset=5`, then the response will start with the 5th most recent person to start following the user.
+
+#### Example Request
+```bash
+curl -X GET "https://api.scratch.mit.edu/users/mres/followers"
+curl -X GET "https://api.scratch.mit.edu/users/mres/followers?limit=2"
 ```
