@@ -8,6 +8,10 @@ Returns an array of users that the specified user is following.
 #### Request Parameters
 * **:username** – the username of the user for whom to get the following list
 
+#### Optional URL Parameters
+* **limit** – integer value representing the number of projects to limit the response to.
+* **offset** – integer value representing where in the list of who the user is following to start retrieving from. Users are returned in order of when they were most recently followed, so if `offset=5`, then the response will start with the 5th most recent person the user started following.
+
 #### Example Request
 ```bash
 curl -X GET "https://api.scratch.mit.edu/users/mres/following"
