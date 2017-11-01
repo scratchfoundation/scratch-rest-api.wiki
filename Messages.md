@@ -30,7 +30,7 @@ curl -X GET "https://api.scratch.mit.edu/users/mres/messages/count"
 Returns messages for the given user. These are data used to generate notifications that would appear on a user's `/messages` page on the Scratch website.
 
 #### Resource Information
-* This endpoint requires authentication
+* This endpoint requires authentication. A user is only able to see messages for themselves.
 * Types of messages that are included in this response
   * `addcomment`
   * `forumpost`
