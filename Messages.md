@@ -67,40 +67,42 @@ curl -X GET "https://api.scratch.mit.edu/users/mres/messages"
 #### Example Response
 ```json
 [
-  {
-    "datetime_created": "2017-10-31T20:28:56.000Z",
-    "comment_type": 1,
-    "comment_fragment": "Hufflepuff is here too! We are also totally a house!",
-    "type": "addcomment",
-    .
-    .
-    .
-  },
-  {
-    "datetime_created": "2017-10-31T16:21:14.000Z",
-    "topic_title": "Coolest things found in the Room of Requirement",
-    "type": "forumpost",
-    .
-    .
-    .
-  },
-  {
-    "datetime_created": "2017-10-31T01:55:36.000Z",
-    "comment_type": 1,
-    "comment_fragment": "My name's Dave and I was also at Hogwarts with HP. We were acquaintances.",
-    "type": "addcomment",
-    .
-    .
-    .
-  },
-  {
-    "datetime_created": "2017-10-31T00:31:53.000Z",
-    "title": "Create your own spell!",
-    "type": "studioactivity",
-    .
-    .
-    .
-  }
+    {
+        "datetime_created": "2017-10-31T20:28:56.000Z",
+        "comment_type": 1,
+        "comment_fragment": "Hufflepuff is here too! We are also totally a house!",
+        "type": "addcomment",
+        "actor_id": 00000000,
+        "actor_username": "<username>",
+        "comment_id": 00000000,
+        "comment_obj_id": 00000000,
+        "comment_obj_title": "<username>",
+        "id": 00000000,
+        "recipient_id": 00000000
+    },
+    {
+        "datetime_created": "2017-10-31T16:21:14.000Z",
+        "topic_title": "Coolest things found in the Room of Requirement",
+        "type": "forumpost",
+        "actor_id": 00000000,
+        "actor_username": "<username>",
+        "id": 00000000,
+        "recipient_id": 00000000,
+        "topic_id": 00000000
+    },
+    {
+        "datetime_created": "2017-10-31T01:55:36.000Z",
+        "comment_type": 0,
+        "comment_fragment": "My name's Dave and I was also at Hogwarts with HP. We were acquaintances.",
+        "type": "addcomment",
+        "actor_id": 00000000,
+        "actor_username": "<username>",
+        "comment_id": 00000000,
+        "comment_obj_id": 00000000,
+        "comment_obj_title": "<project title>",
+        "id": 00000000,
+        "recipient_id": 00000000
+    }
 ]
 ```
 
