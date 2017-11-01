@@ -49,6 +49,16 @@ Returns messages for the given user. These are data used to generate notificatio
 #### Request Parameters
 * **:username** – the username of the user for whom to get messages
 
+#### Optional URL Parameters
+* **limit** – integer value representing the number of messages to limit the response to.
+  * Maximum value: `40`
+  * Default value: `20`
+* **offset** – integer value representing where in the list of the your messages to start retrieving from. Messages are returned in order of when they were created starting with the most recent, so if `offset=5`, then the response will start with the 5th most recently created message.
+  * Default value: `0`
+* **filter** – string value representing the type of messages you'd like to see. Example: if one specifies `comments` as the filter value, then the only messages that will be retrieved are ones relating to comments.
+  * Possible values: `all, comments, projects, studios, forums`
+  * Default value: `all`
+
 #### Example Request
 ```bash
 curl -X GET "https://api.scratch.mit.edu/users/mres/messages"
