@@ -209,12 +209,87 @@ curl -X GET "https://api.scratch.mit.edu/projects/count/all"
 ```
 
 ***
+### GET `/users/:username/following/users/projects`
+
+Returns projects that have been shared by users that the user with the given username is following.
+
+#### Resource Information
+* This endpoint requires authentication. A user is only able to see results for their own username.
+
+#### Request URL
+`https://api.scratch.mit.edu/users/:username/following/users/projects`
+
+#### Request Parameters
+* **:username** – the username of the user for whom you want to get the project list.
+
+#### Example Request
+```bash
+curl -X GET "https://api.scratch.mit.edu/users/mres/following/users/projects"
+```
+
+#### Example Response
+```json
+[
+    {
+        "id": 1657130,
+        "title": "Random Motion",
+        "description": "",
+        "instructions": "",
+        "author": {
+            "id": 1494,
+            "username": "chrisg"
+        },
+        "image": "https://uploads.scratch.mit.edu/projects/thumbnails/1657130.png",
+        "history": {
+            "created": "2011-03-14T22:06:50.000Z",
+            "modified": "2011-03-14T22:06:50.000Z",
+            "shared": "2011-03-14T22:06:50.000Z"
+        },
+        "stats": {
+            "views": 938,
+            "loves": 5,
+            "favorites": 5,
+            "comments": 0
+        },
+        "remix": {
+            "root": null
+        }
+    },
+    {
+        "id": 10118726,
+        "title": "Save the Minifigs!",
+        "description": "This uses the new Video blocks - so your computer needs a webcam for this to work.",
+        "instructions": "Oh no! Lego Minifigs are falling from the sky! It's your job to bounce them back up to their castle in the clouds so they don't end up in the water. They can swim though so it's okay, really.\n\n",
+        "author": {
+            "id": 159,
+            "username": "ericr"
+        },
+        "image": "https://uploads.scratch.mit.edu/projects/thumbnails/10118726.png",
+        "history": {
+            "created": "2013-04-25T05:08:35.000Z",
+            "modified": "2015-09-01T23:31:02.000Z",
+            "shared": "2013-05-15T11:22:19.000Z"
+        },
+        "stats":{
+            "views":17529,
+            "loves":298,
+            "favorites":237,
+            "comments":0
+        },
+        "remix":{
+            "root":null
+        }
+    }
+]
+```
+
+***
 ### GET `/users/:username/following/studios/projects`
 
 Returns projects that have been added to studios that the user with the given username is following.
 
 #### Resource Information
-* This endpoint requires authentication. A user is only able to see results for themselves
+* This endpoint requires authentication. A user is only able to see results for their own username.
 
 #### Request URL
 `https://api.scratch.mit.edu/users/:username/following/studios/projects`
@@ -225,6 +300,81 @@ Returns projects that have been added to studios that the user with the given us
 #### Example Request
 ```bash
 curl -X GET "https://api.scratch.mit.edu/users/mres/following/studios/projects"
+```
+
+#### Example Response
+```json
+[
+    {
+        "id": 1657130,
+        "title": "Random Motion",
+        "description": "",
+        "instructions": "",
+        "author": {
+            "id": 1494,
+            "username": "chrisg"
+        },
+        "image": "https://uploads.scratch.mit.edu/projects/thumbnails/1657130.png",
+        "history": {
+            "created": "2011-03-14T22:06:50.000Z",
+            "modified": "2011-03-14T22:06:50.000Z",
+            "shared": "2011-03-14T22:06:50.000Z"
+        },
+        "stats": {
+            "views": 938,
+            "loves": 5,
+            "favorites": 5,
+            "comments": 0
+        },
+        "remix": {
+            "root": null
+        }
+    },
+    {
+        "id": 10118726,
+        "title": "Save the Minifigs!",
+        "description": "This uses the new Video blocks - so your computer needs a webcam for this to work.",
+        "instructions": "Oh no! Lego Minifigs are falling from the sky! It's your job to bounce them back up to their castle in the clouds so they don't end up in the water. They can swim though so it's okay, really.\n\n",
+        "author": {
+            "id": 159,
+            "username": "ericr"
+        },
+        "image": "https://uploads.scratch.mit.edu/projects/thumbnails/10118726.png",
+        "history": {
+            "created": "2013-04-25T05:08:35.000Z",
+            "modified": "2015-09-01T23:31:02.000Z",
+            "shared": "2013-05-15T11:22:19.000Z"
+        },
+        "stats":{
+            "views":17529,
+            "loves":298,
+            "favorites":237,
+            "comments":0
+        },
+        "remix":{
+            "root":null
+        }
+    }
+]
+```
+
+***
+### GET `/users/:username/following/users/loves`
+
+Returns projects that have been loved by users that the user with the given username is following.
+
+#### Resource Information
+* This endpoint requires authentication. A user is only able to see results for their own username.
+
+#### Request URL
+`https://api.scratch.mit.edu/users/:username/following/users/loves`
+
+#### Request Parameters
+* **:username** – the username of the user for whom you want to get the project list.
+
+#### Example Request
+```bash
+curl -X GET "https://api.scratch.mit.edu/users/mres/following/users/loves"
 ```
 
 #### Example Response
