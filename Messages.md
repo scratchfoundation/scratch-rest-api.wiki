@@ -31,7 +31,6 @@ Returns messages for the given user. These are data used to generate notificatio
 
 #### Resource Information
 * This endpoint requires authentication
-* Response format: `JSON`
 * Types of messages that are included in this response
   * `addcomment`
   * `forumpost`
